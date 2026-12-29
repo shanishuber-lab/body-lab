@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מעבדת הגוף</title>
+<link rel="icon" href="img/skull.webp">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  const th = new URLSearchParams(location.search).get('theme');
+  if (th) document.documentElement.classList.add(th);
+</script>
+</head>
+<body>
+<main id="app"></main>
+<div id="break" hidden></div>
+<script src="js/content.js"></script>
+<script src="js/core.js"></script>
+<script src="js/rounds.js"></script>
+<script src="js/lab.js"></script>
+<script src="js/exps.js"></script>
+<script src="js/breaks.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
